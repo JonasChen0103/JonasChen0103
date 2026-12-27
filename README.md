@@ -15,6 +15,7 @@ Hi, I'm Jonas Blue. Even though I have "Blue" in my name, I'm actually studying 
 <a href="https://letterboxd.com/jonas_chen/film/rush-hour/"><img src="https://a.ltrbxd.com/resized/film-poster/5/0/5/1/7/50517-rush-hour-0-600-0-900-crop.jpg?v=43dae7f97d" width="15.5%" alt="Rush Hour (1998) ★★★" title="Rush Hour (1998) ★★★"></a>
 <a href="https://letterboxd.com/jonas_chen/film/mr-mrs-smith-2005/"><img src="https://a.ltrbxd.com/resized/film-poster/5/1/3/6/5/51365-mr-mrs-smith-0-600-0-900-crop.jpg?v=90968fbbd9" width="15.5%" alt="Mr. &amp; Mrs. Smith (2005) ★★★½" title="Mr. &amp; Mrs. Smith (2005) ★★★½"></a>
 <a href="https://letterboxd.com/jonas_chen/film/chungking-express/2/"><img src="https://a.ltrbxd.com/resized/film-poster/4/5/6/0/2/45602-chungking-express-0-600-0-900-crop.jpg?v=9475abb05b" width="15.5%" alt="Chungking Express (1994) ★★★★½" title="Chungking Express (1994) ★★★★½"></a>
+<a href="https://letterboxd.com/jonas_chen/film/a-star-is-born-2018/1/"><img src="https://a.ltrbxd.com/resized/film-poster/2/6/1/1/0/8/261108-a-star-is-born-0-600-0-900-crop.jpg?v=29d345083a" width="15.5%" alt="A Star Is Born (2018) ★★★★★" title="A Star Is Born (2018) ★★★★★"></a>
 </p>
 <!-- films:end -->
 

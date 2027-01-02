@@ -10,12 +10,12 @@ Hi, I'm Jonas Blue. Even though I have "Blue" in my name, I'm actually studying 
 
 <!-- films:start -->
 <p align="center">
+<a href="https://letterboxd.com/jonas_chen/film/kung-fu-panda/"><img src="https://a.ltrbxd.com/resized/sm/upload/wn/0t/9w/2v/mk3UyyaLyXhgIhmLji25OUPXvGR-0-600-0-900-crop.jpg?v=ad94029f2c" width="15.5%" alt="Kung Fu Panda (2008) ★★★★½" title="Kung Fu Panda (2008) ★★★★½"></a>
+<a href="https://letterboxd.com/jonas_chen/film/bridget-joness-diary/"><img src="https://a.ltrbxd.com/resized/sm/upload/0u/jf/ve/sc/ydsXlFK0fmOphAIjqsmf5U6j1LU-0-600-0-900-crop.jpg?v=d771ae3fb2" width="15.5%" alt="Bridget Jones&#x27;s Diary (2001) ★★★½" title="Bridget Jones&#x27;s Diary (2001) ★★★½"></a>
+<a href="https://letterboxd.com/jonas_chen/film/double-happiness-2025/"><img src="https://a.ltrbxd.com/resized/film-poster/1/4/1/1/4/7/3/1411473-double-happiness-2025-0-600-0-900-crop.jpg?v=b719d5f443" width="15.5%" alt="Double Happiness (2025) ★★★★" title="Double Happiness (2025) ★★★★"></a>
+<a href="https://letterboxd.com/jonas_chen/film/home-alone/"><img src="https://a.ltrbxd.com/resized/sm/upload/e6/mn/oi/ky/8IWPBT1rkAaI8Kpk5V3WfQRklJ7-0-600-0-900-crop.jpg?v=cb22d36a0e" width="15.5%" alt="Home Alone (1990) ★★★★" title="Home Alone (1990) ★★★★"></a>
 <a href="https://letterboxd.com/jonas_chen/film/materialists/"><img src="https://a.ltrbxd.com/resized/film-poster/1/0/2/4/5/6/2/1024562-materialists-0-600-0-900-crop.jpg?v=ae3470f333" width="15.5%" alt="Materialists (2025) ★★★★" title="Materialists (2025) ★★★★"></a>
 <a href="https://letterboxd.com/jonas_chen/film/the-grand-budapest-hotel/1/"><img src="https://a.ltrbxd.com/resized/film-poster/9/5/1/1/3/95113-the-grand-budapest-hotel-0-600-0-900-crop.jpg?v=6ac71cf4ba" width="15.5%" alt="The Grand Budapest Hotel (2014) ★★★★½" title="The Grand Budapest Hotel (2014) ★★★★½"></a>
-<a href="https://letterboxd.com/jonas_chen/film/rush-hour/"><img src="https://a.ltrbxd.com/resized/film-poster/5/0/5/1/7/50517-rush-hour-0-600-0-900-crop.jpg?v=43dae7f97d" width="15.5%" alt="Rush Hour (1998) ★★★" title="Rush Hour (1998) ★★★"></a>
-<a href="https://letterboxd.com/jonas_chen/film/mr-mrs-smith-2005/"><img src="https://a.ltrbxd.com/resized/film-poster/5/1/3/6/5/51365-mr-mrs-smith-0-600-0-900-crop.jpg?v=90968fbbd9" width="15.5%" alt="Mr. &amp; Mrs. Smith (2005) ★★★½" title="Mr. &amp; Mrs. Smith (2005) ★★★½"></a>
-<a href="https://letterboxd.com/jonas_chen/film/chungking-express/2/"><img src="https://a.ltrbxd.com/resized/film-poster/4/5/6/0/2/45602-chungking-express-0-600-0-900-crop.jpg?v=9475abb05b" width="15.5%" alt="Chungking Express (1994) ★★★★½" title="Chungking Express (1994) ★★★★½"></a>
-<a href="https://letterboxd.com/jonas_chen/film/a-star-is-born-2018/1/"><img src="https://a.ltrbxd.com/resized/film-poster/2/6/1/1/0/8/261108-a-star-is-born-0-600-0-900-crop.jpg?v=29d345083a" width="15.5%" alt="A Star Is Born (2018) ★★★★★" title="A Star Is Born (2018) ★★★★★"></a>
 </p>
 <!-- films:end -->
 
